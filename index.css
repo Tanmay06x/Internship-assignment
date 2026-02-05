@@ -72,7 +72,7 @@ nav{
     list-style: none;
     transition: 0.3s ease-in-out;
 }
-.nav-items li::after{
+.nav-items .list::after{
     content: "";
     position: absolute;
     left: 0;
@@ -82,7 +82,7 @@ nav{
     background-color:  #f3f1ec;  
     transition: width 0.5s ease;
 }
-.nav-items li:hover::after{
+.nav-items .list:hover::after{
     width: 100%;
 }
 .nav-items li:hover{
